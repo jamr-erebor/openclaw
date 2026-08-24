@@ -344,6 +344,14 @@ export function buildBuiltinChatCommands(): ChatCommandDefinition[] {
       category: "management",
     }),
     defineChatCommand({
+      key: "domain-research",
+      description: "Spawn background domain research for Netphase opportunities.",
+      textAlias: "/domain-research",
+      acceptsArgs: true,
+      scope: "text",
+      category: "management",
+    }),
+    defineChatCommand({
       key: "acp",
       nativeName: "acp",
       description: "Manage ACP sessions and runtime options.",

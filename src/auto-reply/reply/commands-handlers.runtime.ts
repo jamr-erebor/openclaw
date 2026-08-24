@@ -6,6 +6,7 @@ import { handleBtwCommand } from "./commands-btw.js";
 import { handleCompactCommand } from "./commands-compact.js";
 import { handleConfigCommand, handleDebugCommand } from "./commands-config.js";
 import { handleContextCommand } from "./commands-context-command.js";
+import { handleDomainResearchCommand } from "./commands-domain-research.js";
 import {
   handleCommandsListCommand,
   handleExportSessionCommand,
@@ -55,6 +56,7 @@ export function loadCommandHandlers(): CommandHandler[] {
     handleContextCommand,
     handleExportSessionCommand,
     handleWhoamiCommand,
+    handleDomainResearchCommand,
     handleSubagentsCommand,
     handleAcpCommand,
     handleMcpCommand,
